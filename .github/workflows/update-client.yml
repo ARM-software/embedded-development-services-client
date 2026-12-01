@@ -25,6 +25,7 @@ permissions:
   contents: write
   checks: write
   pull-requests: write
+  workflows: write
 
 jobs:
   get-all-service-definition:
@@ -55,10 +56,10 @@ jobs:
         token: ${{ secrets.GITHUB_TOKEN }}
         ref: ${{ inputs.branch || github.head_ref || github.ref }}
     - name: Update Go
-      continue-on-error: true
       uses: ARM-software/update-go-action@v1
       with:
         dockerfile: Dockerfile.client
+        fail-on-error: false
         token: ${{ secrets.ARM_SOFTWARE_TOKEN || github.token }}
         private-module-prefix: github.com/ARM-software
         commit-user-name: monty-bot
