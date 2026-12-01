@@ -23,6 +23,8 @@ on:
 
 permissions:
   contents: write
+  checks: write
+  pull-requests: write
 
 jobs:
   get-all-service-definition:
