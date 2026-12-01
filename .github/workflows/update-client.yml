@@ -161,4 +161,4 @@ jobs:
       if: ${{ github.ref == 'refs/heads/main' || github.ref_name == 'main' || inputs.branch == 'main' || inputs.branch == 'refs/heads/main' }}
       run: gh workflow run release.yml -f release_type=release
     env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_TOKEN: ${{ secrets.ARM_SOFTWARE_TOKEN }}
