@@ -1,1 +1,0 @@
-Fix the client update workflow so it parses correctly and can push Go version updates that modify workflow files.

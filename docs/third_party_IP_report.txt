@@ -1,6 +1,6 @@
                                 3rd party IP report for Arm embedded development services HTTP client
 
-                                         2026-11-27 01:11:52.148417
+                                         2026-12-01 18:48:02.415861
 
 # Summary:
     Licence compliance: Compliant
@@ -28,12 +28,12 @@
 - github.com/ARM-software/golang-utils/utils/charset:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/charset/v1.172.0/utils/charset/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/charset/v1.173.0/utils/charset/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/charset/v1.172.0/utils/charset/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/charset/v1.173.0/utils/charset/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -82,12 +82,12 @@
 - github.com/ARM-software/golang-utils/utils/config:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/config/v1.172.0/utils/config/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/config/v1.173.0/utils/config/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/config/v1.172.0/utils/config/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/config/v1.173.0/utils/config/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -100,12 +100,12 @@
 - github.com/ARM-software/golang-utils/utils/encoding/base64:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/encoding/v1.172.0/utils/encoding/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/encoding/v1.173.0/utils/encoding/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/encoding/v1.172.0/utils/encoding/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/encoding/v1.173.0/utils/encoding/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -136,12 +136,12 @@
 - github.com/ARM-software/golang-utils/utils/filesystem:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/filesystem/v1.172.0/utils/filesystem/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/filesystem/v1.173.0/utils/filesystem/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/filesystem/v1.172.0/utils/filesystem/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/filesystem/v1.173.0/utils/filesystem/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -154,12 +154,12 @@
 - github.com/ARM-software/golang-utils/utils/hashing:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/hashing/v1.172.0/utils/hashing/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/hashing/v1.173.0/utils/hashing/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/hashing/v1.172.0/utils/hashing/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/hashing/v1.173.0/utils/hashing/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -172,12 +172,12 @@
 - github.com/ARM-software/golang-utils/utils/keyring:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/keyring/v1.172.0/utils/keyring/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/keyring/v1.173.0/utils/keyring/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/keyring/v1.172.0/utils/keyring/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/keyring/v1.173.0/utils/keyring/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -190,12 +190,12 @@
 - github.com/ARM-software/golang-utils/utils/logs/logrimp:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/logs/logrimp/v1.172.0/utils/logs/logrimp/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/logs/logrimp/v1.173.0/utils/logs/logrimp/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/logs/logrimp/v1.172.0/utils/logs/logrimp/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/logs/logrimp/v1.173.0/utils/logs/logrimp/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -208,12 +208,12 @@
 - github.com/ARM-software/golang-utils/utils/maps:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/maps/v1.172.0/utils/maps/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/maps/v1.173.0/utils/maps/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/maps/v1.172.0/utils/maps/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/maps/v1.173.0/utils/maps/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -244,12 +244,12 @@
 - github.com/ARM-software/golang-utils/utils/platform:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/platform/v1.172.0/utils/platform/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/platform/v1.173.0/utils/platform/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/platform/v1.172.0/utils/platform/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/platform/v1.173.0/utils/platform/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -262,12 +262,12 @@
 - github.com/ARM-software/golang-utils/utils/proc:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/proc/v1.172.0/utils/proc/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/proc/v1.173.0/utils/proc/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/proc/v1.172.0/utils/proc/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/proc/v1.173.0/utils/proc/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -316,12 +316,12 @@
 - github.com/ARM-software/golang-utils/utils/resource:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/resource/v1.172.0/utils/resource/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/resource/v1.173.0/utils/resource/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/resource/v1.172.0/utils/resource/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/resource/v1.173.0/utils/resource/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -352,12 +352,12 @@
 - github.com/ARM-software/golang-utils/utils/safeio:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/safeio/v1.172.0/utils/safeio/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/safeio/v1.173.0/utils/safeio/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/safeio/v1.172.0/utils/safeio/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/safeio/v1.173.0/utils/safeio/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -370,12 +370,12 @@
 - github.com/ARM-software/golang-utils/utils/serialisation/maps:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/serialisation/v1.172.0/utils/serialisation/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/serialisation/v1.173.0/utils/serialisation/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/serialisation/v1.172.0/utils/serialisation/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/serialisation/v1.173.0/utils/serialisation/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -388,12 +388,12 @@
 - github.com/ARM-software/golang-utils/utils/strings:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/strings/v1.172.0/utils/strings/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/strings/v1.173.0/utils/strings/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/strings/v1.172.0/utils/strings/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/strings/v1.173.0/utils/strings/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -406,12 +406,12 @@
 - github.com/ARM-software/golang-utils/utils/subprocess/command:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/subprocess/command/v1.172.0/utils/subprocess/command/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/subprocess/command/v1.173.0/utils/subprocess/command/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/subprocess/command/v1.172.0/utils/subprocess/command/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/subprocess/command/v1.173.0/utils/subprocess/command/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -424,12 +424,12 @@
 - github.com/ARM-software/golang-utils/utils/units/multiplication:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/units/multiplication/v1.172.0/utils/units/multiplication/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/units/multiplication/v1.173.0/utils/units/multiplication/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/units/multiplication/v1.172.0/utils/units/multiplication/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/units/multiplication/v1.173.0/utils/units/multiplication/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -442,12 +442,12 @@
 - github.com/ARM-software/golang-utils/utils/units/size:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/units/size/v1.172.0/utils/units/size/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/units/size/v1.173.0/utils/units/size/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/units/size/v1.172.0/utils/units/size/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/units/size/v1.173.0/utils/units/size/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -460,12 +460,12 @@
 - github.com/ARM-software/golang-utils/utils/url:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/url/v1.172.0/utils/url/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/url/v1.173.0/utils/url/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/url/v1.172.0/utils/url/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/url/v1.173.0/utils/url/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -478,12 +478,12 @@
 - github.com/ARM-software/golang-utils/utils/validation:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/ARM-software/golang-utils/blob/utils/validation/v1.172.0/utils/validation/LICENSE
+    URL: https://github.com/ARM-software/golang-utils/blob/utils/validation/v1.173.0/utils/validation/LICENSE
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/validation/v1.172.0/utils/validation/LICENSE
+    Evidence: licence: https://github.com/ARM-software/golang-utils/blob/utils/validation/v1.173.0/utils/validation/LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -1271,12 +1271,12 @@
 - github.com/spf13/cobra:
     [X] Compliant?
     [X] Dependency?
-    URL: https://github.com/spf13/cobra/blob/v1.7.0/LICENSE.txt
+    URL: https://github.com/spf13/cobra/blob/v1.10.2/LICENSE.txt
     Licence: Apache-2.0
     Licence source: tool
     Declared licence: Apache-2.0
     Licence classifiers: None
-    Evidence: licence: https://github.com/spf13/cobra/blob/v1.7.0/LICENSE.txt
+    Evidence: licence: https://github.com/spf13/cobra/blob/v1.10.2/LICENSE.txt
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -1541,12 +1541,12 @@
 - golang.org/x/crypto/blake2b:
     [X] Compliant?
     [X] Dependency?
-    URL: https://cs.opensource.google/go/x/crypto/+/v0.58.0:LICENSE
+    URL: https://cs.opensource.google/go/x/crypto/+/v0.59.0:LICENSE
     Licence: BSD-3-Clause
     Licence source: tool
     Declared licence: BSD-3-Clause
     Licence classifiers: None
-    Evidence: licence: https://cs.opensource.google/go/x/crypto/+/v0.58.0:LICENSE
+    Evidence: licence: https://cs.opensource.google/go/x/crypto/+/v0.59.0:LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -1595,12 +1595,12 @@
 - golang.org/x/net/idna:
     [X] Compliant?
     [X] Dependency?
-    URL: https://cs.opensource.google/go/x/net/+/v0.62.0:LICENSE
+    URL: https://cs.opensource.google/go/x/net/+/v0.63.0:LICENSE
     Licence: BSD-3-Clause
     Licence source: tool
     Declared licence: BSD-3-Clause
     Licence classifiers: None
-    Evidence: licence: https://cs.opensource.google/go/x/net/+/v0.62.0:LICENSE
+    Evidence: licence: https://cs.opensource.google/go/x/net/+/v0.63.0:LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -1631,12 +1631,12 @@
 - golang.org/x/sys:
     [X] Compliant?
     [X] Dependency?
-    URL: https://cs.opensource.google/go/x/sys/+/v0.49.0:LICENSE
+    URL: https://cs.opensource.google/go/x/sys/+/v0.50.0:LICENSE
     Licence: BSD-3-Clause
     Licence source: tool
     Declared licence: BSD-3-Clause
     Licence classifiers: None
-    Evidence: licence: https://cs.opensource.google/go/x/sys/+/v0.49.0:LICENSE
+    Evidence: licence: https://cs.opensource.google/go/x/sys/+/v0.50.0:LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 
@@ -1667,12 +1667,12 @@
 - golang.org/x/tools:
     [X] Compliant?
     [X] Dependency?
-    URL: https://cs.opensource.google/go/x/tools/+/v0.52.0:LICENSE
+    URL: https://cs.opensource.google/go/x/tools/+/v0.53.0:LICENSE
     Licence: BSD-3-Clause
     Licence source: tool
     Declared licence: BSD-3-Clause
     Licence classifiers: None
-    Evidence: licence: https://cs.opensource.google/go/x/tools/+/v0.52.0:LICENSE
+    Evidence: licence: https://cs.opensource.google/go/x/tools/+/v0.53.0:LICENSE
     Licence compliance: Automatic licence assessment meets the configured policy.
     Licence assessment: ALLOW (automatic: ALLOW) — A permissive dependency generally permits redistribution; retain its notices and conditions.
 

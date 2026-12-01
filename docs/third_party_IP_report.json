@@ -57,7 +57,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/charset/v1.172.0/utils/charset/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/charset/v1.173.0/utils/charset/LICENSE",
           "text": ""
         }
       ],
@@ -68,8 +68,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/charset",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/charset/v1.172.0/utils/charset/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/charset/v1.173.0/utils/charset/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/collection": {
       "anchor": "package-5d8ebae1-4f27-10ca-0b0e-104d8e677928",
@@ -186,7 +186,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/config/v1.172.0/utils/config/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/config/v1.173.0/utils/config/LICENSE",
           "text": ""
         }
       ],
@@ -197,8 +197,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/config",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/config/v1.172.0/utils/config/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/config/v1.173.0/utils/config/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/encoding/base64": {
       "anchor": "package-2141e07b-0fa6-49af-e4c3-d4e45e24b5d5",
@@ -229,7 +229,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/encoding/v1.172.0/utils/encoding/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/encoding/v1.173.0/utils/encoding/LICENSE",
           "text": ""
         }
       ],
@@ -240,8 +240,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/encoding/base64",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/encoding/v1.172.0/utils/encoding/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/encoding/v1.173.0/utils/encoding/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/field": {
       "anchor": "package-24676c30-1cd1-e992-eba9-d560d3a3000b",
@@ -315,7 +315,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/filesystem/v1.172.0/utils/filesystem/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/filesystem/v1.173.0/utils/filesystem/LICENSE",
           "text": ""
         }
       ],
@@ -326,8 +326,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/filesystem",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/filesystem/v1.172.0/utils/filesystem/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/filesystem/v1.173.0/utils/filesystem/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/hashing": {
       "anchor": "package-c4ce792c-2271-cec7-9197-4235a265c6ac",
@@ -358,7 +358,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/hashing/v1.172.0/utils/hashing/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/hashing/v1.173.0/utils/hashing/LICENSE",
           "text": ""
         }
       ],
@@ -369,8 +369,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/hashing",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/hashing/v1.172.0/utils/hashing/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/hashing/v1.173.0/utils/hashing/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/keyring": {
       "anchor": "package-74151651-4793-03a9-6b4c-ad05f7cee29b",
@@ -401,7 +401,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/keyring/v1.172.0/utils/keyring/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/keyring/v1.173.0/utils/keyring/LICENSE",
           "text": ""
         }
       ],
@@ -412,8 +412,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/keyring",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/keyring/v1.172.0/utils/keyring/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/keyring/v1.173.0/utils/keyring/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/logs/logrimp": {
       "anchor": "package-c8498a39-9367-a010-f59c-4480f987b058",
@@ -444,7 +444,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/logs/logrimp/v1.172.0/utils/logs/logrimp/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/logs/logrimp/v1.173.0/utils/logs/logrimp/LICENSE",
           "text": ""
         }
       ],
@@ -455,8 +455,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/logs/logrimp",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/logs/logrimp/v1.172.0/utils/logs/logrimp/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/logs/logrimp/v1.173.0/utils/logs/logrimp/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/maps": {
       "anchor": "package-b78fcfbc-8335-9cca-58b0-92d2b2e480a2",
@@ -487,7 +487,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/maps/v1.172.0/utils/maps/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/maps/v1.173.0/utils/maps/LICENSE",
           "text": ""
         }
       ],
@@ -498,8 +498,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/maps",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/maps/v1.172.0/utils/maps/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/maps/v1.173.0/utils/maps/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/parallelisation": {
       "anchor": "package-d3ebb9ad-d946-ce54-8081-d437100a166b",
@@ -573,7 +573,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/platform/v1.172.0/utils/platform/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/platform/v1.173.0/utils/platform/LICENSE",
           "text": ""
         }
       ],
@@ -584,8 +584,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/platform",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/platform/v1.172.0/utils/platform/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/platform/v1.173.0/utils/platform/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/proc": {
       "anchor": "package-35a38d85-09b2-549b-e9f0-1e064a417601",
@@ -616,7 +616,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/proc/v1.172.0/utils/proc/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/proc/v1.173.0/utils/proc/LICENSE",
           "text": ""
         }
       ],
@@ -627,8 +627,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/proc",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/proc/v1.172.0/utils/proc/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/proc/v1.173.0/utils/proc/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/ptr": {
       "anchor": "package-3ff27f68-95a6-a4a6-6309-cff4f84c51e4",
@@ -745,7 +745,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/resource/v1.172.0/utils/resource/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/resource/v1.173.0/utils/resource/LICENSE",
           "text": ""
         }
       ],
@@ -756,8 +756,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/resource",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/resource/v1.172.0/utils/resource/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/resource/v1.173.0/utils/resource/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/safecast": {
       "anchor": "package-cfcf4a15-5f76-a0eb-6e7a-00173334177f",
@@ -831,7 +831,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/safeio/v1.172.0/utils/safeio/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/safeio/v1.173.0/utils/safeio/LICENSE",
           "text": ""
         }
       ],
@@ -842,8 +842,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/safeio",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/safeio/v1.172.0/utils/safeio/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/safeio/v1.173.0/utils/safeio/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/serialisation/maps": {
       "anchor": "package-be3815fa-58ee-320e-9181-8d13a8dfdaf5",
@@ -874,7 +874,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/serialisation/v1.172.0/utils/serialisation/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/serialisation/v1.173.0/utils/serialisation/LICENSE",
           "text": ""
         }
       ],
@@ -885,8 +885,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/serialisation/maps",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/serialisation/v1.172.0/utils/serialisation/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/serialisation/v1.173.0/utils/serialisation/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/strings": {
       "anchor": "package-6b412ec8-79b4-ee7d-8b63-2b8d86443263",
@@ -917,7 +917,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/strings/v1.172.0/utils/strings/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/strings/v1.173.0/utils/strings/LICENSE",
           "text": ""
         }
       ],
@@ -928,8 +928,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/strings",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/strings/v1.172.0/utils/strings/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/strings/v1.173.0/utils/strings/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/subprocess/command": {
       "anchor": "package-13626777-0feb-8a75-3693-85ff65c85ff4",
@@ -960,7 +960,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/subprocess/command/v1.172.0/utils/subprocess/command/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/subprocess/command/v1.173.0/utils/subprocess/command/LICENSE",
           "text": ""
         }
       ],
@@ -971,8 +971,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/subprocess/command",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/subprocess/command/v1.172.0/utils/subprocess/command/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/subprocess/command/v1.173.0/utils/subprocess/command/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/units/multiplication": {
       "anchor": "package-6e18bf13-618f-1135-d420-aa88ec21eb63",
@@ -1003,7 +1003,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/units/multiplication/v1.172.0/utils/units/multiplication/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/units/multiplication/v1.173.0/utils/units/multiplication/LICENSE",
           "text": ""
         }
       ],
@@ -1014,8 +1014,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/units/multiplication",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/units/multiplication/v1.172.0/utils/units/multiplication/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/units/multiplication/v1.173.0/utils/units/multiplication/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/units/size": {
       "anchor": "package-ce79d92e-80d7-2587-a8b8-f0a8c613a0cb",
@@ -1046,7 +1046,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/units/size/v1.172.0/utils/units/size/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/units/size/v1.173.0/utils/units/size/LICENSE",
           "text": ""
         }
       ],
@@ -1057,8 +1057,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/units/size",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/units/size/v1.172.0/utils/units/size/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/units/size/v1.173.0/utils/units/size/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/url": {
       "anchor": "package-54a73b5e-e089-bc64-d536-75060f0c6d32",
@@ -1089,7 +1089,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/url/v1.172.0/utils/url/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/url/v1.173.0/utils/url/LICENSE",
           "text": ""
         }
       ],
@@ -1100,8 +1100,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/url",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/url/v1.172.0/utils/url/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/url/v1.173.0/utils/url/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/validation": {
       "anchor": "package-b70f849f-94b8-ad7f-1696-e6b03222374f",
@@ -1132,7 +1132,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/ARM-software/golang-utils/blob/utils/validation/v1.172.0/utils/validation/LICENSE",
+          "path": "https://github.com/ARM-software/golang-utils/blob/utils/validation/v1.173.0/utils/validation/LICENSE",
           "text": ""
         }
       ],
@@ -1143,8 +1143,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/ARM-software/golang-utils/utils/validation",
-      "url": "https://github.com/ARM-software/golang-utils/blob/utils/validation/v1.172.0/utils/validation/LICENSE",
-      "version": "v1.172.0"
+      "url": "https://github.com/ARM-software/golang-utils/blob/utils/validation/v1.173.0/utils/validation/LICENSE",
+      "version": "v1.173.0"
     },
     "github.com/ARM-software/golang-utils/utils/value": {
       "anchor": "package-5b2cbcf0-dfd3-f6bd-30d0-ca34dd2cbedd",
@@ -3032,7 +3032,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://github.com/spf13/cobra/blob/v1.7.0/LICENSE.txt",
+          "path": "https://github.com/spf13/cobra/blob/v1.10.2/LICENSE.txt",
           "text": ""
         }
       ],
@@ -3043,8 +3043,8 @@
       },
       "mark_as_problematic": false,
       "name": "github.com/spf13/cobra",
-      "url": "https://github.com/spf13/cobra/blob/v1.7.0/LICENSE.txt",
-      "version": "v1.7.0"
+      "url": "https://github.com/spf13/cobra/blob/v1.10.2/LICENSE.txt",
+      "version": "v1.10.2"
     },
     "github.com/spf13/pflag": {
       "anchor": "package-21b264e5-203c-540e-ba92-84649450f986",
@@ -3677,7 +3677,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://cs.opensource.google/go/x/crypto/+/v0.58.0:LICENSE",
+          "path": "https://cs.opensource.google/go/x/crypto/+/v0.59.0:LICENSE",
           "text": ""
         }
       ],
@@ -3688,8 +3688,8 @@
       },
       "mark_as_problematic": false,
       "name": "golang.org/x/crypto/blake2b",
-      "url": "https://cs.opensource.google/go/x/crypto/+/v0.58.0:LICENSE",
-      "version": "v0.58.0"
+      "url": "https://cs.opensource.google/go/x/crypto/+/v0.59.0:LICENSE",
+      "version": "v0.59.0"
     },
     "golang.org/x/exp/maps": {
       "anchor": "package-10cdd565-d750-e332-5996-a47e6d88d5d1",
@@ -3806,7 +3806,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://cs.opensource.google/go/x/net/+/v0.62.0:LICENSE",
+          "path": "https://cs.opensource.google/go/x/net/+/v0.63.0:LICENSE",
           "text": ""
         }
       ],
@@ -3817,8 +3817,8 @@
       },
       "mark_as_problematic": false,
       "name": "golang.org/x/net/idna",
-      "url": "https://cs.opensource.google/go/x/net/+/v0.62.0:LICENSE",
-      "version": "v0.62.0"
+      "url": "https://cs.opensource.google/go/x/net/+/v0.63.0:LICENSE",
+      "version": "v0.63.0"
     },
     "golang.org/x/sync/errgroup": {
       "anchor": "package-e052dc72-59f1-da29-2aae-c40ab70887ca",
@@ -3892,7 +3892,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://cs.opensource.google/go/x/sys/+/v0.49.0:LICENSE",
+          "path": "https://cs.opensource.google/go/x/sys/+/v0.50.0:LICENSE",
           "text": ""
         }
       ],
@@ -3903,8 +3903,8 @@
       },
       "mark_as_problematic": false,
       "name": "golang.org/x/sys",
-      "url": "https://cs.opensource.google/go/x/sys/+/v0.49.0:LICENSE",
-      "version": "v0.49.0"
+      "url": "https://cs.opensource.google/go/x/sys/+/v0.50.0:LICENSE",
+      "version": "v0.50.0"
     },
     "golang.org/x/text": {
       "anchor": "package-d21fca5b-b1f8-d72b-9221-0e4500b5b865",
@@ -3978,7 +3978,7 @@
       "licence_evidence": [
         {
           "kind": "licence",
-          "path": "https://cs.opensource.google/go/x/tools/+/v0.52.0:LICENSE",
+          "path": "https://cs.opensource.google/go/x/tools/+/v0.53.0:LICENSE",
           "text": ""
         }
       ],
@@ -3989,8 +3989,8 @@
       },
       "mark_as_problematic": false,
       "name": "golang.org/x/tools",
-      "url": "https://cs.opensource.google/go/x/tools/+/v0.52.0:LICENSE",
-      "version": "v0.52.0"
+      "url": "https://cs.opensource.google/go/x/tools/+/v0.53.0:LICENSE",
+      "version": "v0.53.0"
     },
     "gopkg.in/yaml.v3": {
       "anchor": "package-7f8140c8-eb7f-e036-8509-d3cc7fba9d47",
@@ -4057,7 +4057,7 @@
     "licence_href": "https://github.com/ARM-software/embedded-development-services-client/blob/main/LICENSE",
     "name": "Arm embedded development services HTTP client"
   },
-  "render_time": "2026-11-27T01:11:52.148417",
+  "render_time": "2026-12-01T18:48:02.415861",
   "undocumented_exemptions": [],
   "unknown_licences": [
     "github.com/invopop/yaml"

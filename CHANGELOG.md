@@ -2,6 +2,26 @@
 Copyright (C) 2020-2026 Arm Limited or its affiliates and Contributors. All rights reserved.
 SPDX-License-Identifier: Apache-2.0
 -->
+# 1.110.1 (2026-12-01)
+
+## Bugfixes
+
+- Fix repository automation for Go version updates and Dependabot configuration. (#202612010923)
+- Fix the client update workflow so it parses correctly and can push Go version updates that modify workflow files. (#202612011320)
+- Fix the client update workflow so it only triggers the release workflow when running on the main branch. (#202612011430)
+- Fix the client update workflow so it authenticates release dispatches with the repository automation token. (#202612011500)
+- Dependency upgrade: scorecard-action-2.6.0 (#20261201095459512405573)
+- Dependency upgrade: golang-utils-1.173.0 (#20261201095505343444952)
+- Dependency upgrade: golang-utils-52e0226936 (#20261201095519714613743)
+- Dependency upgrade: upload-sarif-4.39.5 (#20261201095520076263881)
+- Dependency upgrade: cobra-1.10.2 (#20261201095526086362884)
+- Dependency upgrade: tools-0.53.0 (#20261201095527083400930)
+
+
+<!--
+Copyright (C) 2020-2026 Arm Limited or its affiliates and Contributors. All rights reserved.
+SPDX-License-Identifier: Apache-2.0
+-->
 # 1.110.0 (2026-11-27)
 
 ## Features

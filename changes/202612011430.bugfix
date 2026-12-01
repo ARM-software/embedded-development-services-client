@@ -1,1 +1,0 @@
-Fix the client update workflow so it only triggers the release workflow when running on the main branch.
