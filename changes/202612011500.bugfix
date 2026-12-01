@@ -1,0 +1,1 @@
+Fix the client update workflow so it authenticates release dispatches with the repository automation token.
