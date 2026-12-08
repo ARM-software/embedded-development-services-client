@@ -2,6 +2,17 @@
 Copyright (C) 2020-2026 Arm Limited or its affiliates and Contributors. All rights reserved.
 SPDX-License-Identifier: Apache-2.0
 -->
+# 1.111.0 (2026-12-08)
+
+## Features
+
+- Updated client due to schema changes (#20261208010826285307376)
+
+
+<!--
+Copyright (C) 2020-2026 Arm Limited or its affiliates and Contributors. All rights reserved.
+SPDX-License-Identifier: Apache-2.0
+-->
 # 1.110.1 (2026-12-01)
 
 ## Bugfixes
