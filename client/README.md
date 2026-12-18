@@ -1,7 +1,3 @@
-<!--
-Copyright (C) 2020-2026 Arm Limited or its affiliates and Contributors. All rights reserved.
-SPDX-License-Identifier: Apache-2.0
--->
 # Go API client for client
 
 This API provides a RESTful interface to all the Solar services e.g. looking for boards, building projects, etc.
