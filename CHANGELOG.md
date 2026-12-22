@@ -1,3 +1,17 @@
+# 1.112.0 (2026-12-22)
+
+## Misc
+
+- #20261222090403918661595
+
+
+# 1.112.0 (2026-12-18)
+
+## Features
+
+- Updated client due to schema changes (#20261218010708569486865)
+
+
 <!--
 Copyright (C) 2020-2026 Arm Limited or its affiliates and Contributors. All rights reserved.
 SPDX-License-Identifier: Apache-2.0

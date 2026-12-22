@@ -4,10 +4,12 @@ go 1.26.0
 
 require (
 	github.com/ARM-software/golang-utils/utils/commonerrors v1.181.0
-	github.com/ARM-software/golang-utils/utils/config v1.173.0
-	github.com/ARM-software/golang-utils/utils/filesystem v1.173.0
-	github.com/ARM-software/golang-utils/utils/logs/logrimp v1.173.0
 	github.com/ARM-software/golang-utils/utils/parallelisation v1.181.0
+	github.com/ARM-software/golang-utils/utils/commonerrors v1.180.0
+	github.com/ARM-software/golang-utils/utils/config v1.180.0
+	github.com/ARM-software/golang-utils/utils/filesystem v1.180.0
+	github.com/ARM-software/golang-utils/utils/logs/logrimp v1.180.0
+	github.com/ARM-software/golang-utils/utils/parallelisation v1.180.0
 	github.com/deckarep/golang-set/v2 v2.9.0
 	github.com/getkin/kin-openapi v0.112.0
 	github.com/go-ozzo/ozzo-validation v3.6.0+incompatible
@@ -19,28 +21,28 @@ require (
 )
 
 require (
-	github.com/ARM-software/golang-utils/utils/charset v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/collection v1.181.0 // indirect
-	github.com/ARM-software/golang-utils/utils/encoding v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/field v1.181.0 // indirect
-	github.com/ARM-software/golang-utils/utils/hashing v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/keyring v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/maps v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/platform v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/proc v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/ptr v1.181.0 // indirect
-	github.com/ARM-software/golang-utils/utils/reflection v1.181.0 // indirect
-	github.com/ARM-software/golang-utils/utils/resource v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/safecast v1.181.0 // indirect
-	github.com/ARM-software/golang-utils/utils/safeio v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/serialisation v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/strings v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/subprocess/command v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/units/multiplication v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/units/size v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/url v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/validation v1.173.0 // indirect
-	github.com/ARM-software/golang-utils/utils/value v1.181.0 // indirect
+	github.com/ARM-software/golang-utils/utils/charset v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/collection v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/encoding v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/field v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/hashing v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/keyring v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/maps v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/platform v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/proc v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/ptr v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/reflection v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/resource v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/safecast v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/safeio v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/serialisation v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/strings v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/subprocess/command v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/units/multiplication v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/units/size v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/url v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/validation v1.180.0 // indirect
+	github.com/ARM-software/golang-utils/utils/value v1.180.0 // indirect
 	github.com/OneOfOne/xxhash v1.2.8 // indirect
 	github.com/asaskevich/govalidator v0.0.0-20210307081110-f21760c49a8d // indirect
 	github.com/avast/retry-go/v4 v4.7.0 // indirect
@@ -49,11 +51,10 @@ require (
 	github.com/danieljoos/wincred v1.2.3 // indirect
 	github.com/djherbis/times v1.6.0 // indirect
 	github.com/dolmen-go/contextio v1.0.0 // indirect
-	github.com/ebitengine/purego v0.11.2 // indirect
+	github.com/ebitengine/purego v0.11.3 // indirect
 	github.com/evanphx/hclogr v0.2.0 // indirect
 	github.com/fatih/color v1.16.0 // indirect
 	github.com/fsnotify/fsnotify v1.9.0 // indirect
-	github.com/go-faker/faker/v4 v4.12.1 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/zapr v1.3.0 // indirect
 	github.com/go-ole/go-ole v1.2.6 // indirect
@@ -79,22 +80,22 @@ require (
 	github.com/mohae/deepcopy v0.0.0-20170929034955-c48cc78d4826 // indirect
 	github.com/pelletier/go-toml/v2 v2.2.4 // indirect
 	github.com/petermattis/goid v0.0.0-20250813065127-a731cc31b4fe // indirect
-	github.com/power-devops/perfstat v0.0.0-20260805114148-88456608a4f6 // indirect
+	github.com/power-devops/perfstat v0.0.0-20260916203055-22a1a467d9f0 // indirect
 	github.com/sagikazarmark/locafero v0.11.0 // indirect
 	github.com/sasha-s/go-deadlock v0.3.9 // indirect
 	github.com/scjalliance/comshim v0.0.0-20190308082608-cf06d2532c4e // indirect
-	github.com/shirou/gopsutil/v4 v4.26.10 // indirect
+	github.com/shirou/gopsutil/v4 v4.26.11 // indirect
 	github.com/sirupsen/logrus v1.10.2 // indirect
 	github.com/sourcegraph/conc v0.3.1-0.20240121214520-5f936abd7ae8 // indirect
 	github.com/spaolacci/murmur3 v1.1.0 // indirect
-	github.com/spf13/afero v1.15.0 // indirect
+	github.com/spf13/afero v1.16.1 // indirect
 	github.com/spf13/cast v1.10.0 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/subosito/gotenv v1.6.0 // indirect
 	github.com/tklauser/go-sysconf v0.4.0 // indirect
 	github.com/tklauser/numcpus v0.12.0 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
-	github.com/zalando/go-keyring v0.2.8 // indirect
+	github.com/zalando/go-keyring v0.2.9 // indirect
 	go.mongodb.org/mongo-driver v1.17.7 // indirect
 	go.uber.org/atomic v1.12.0 // indirect
 	go.uber.org/multierr v1.10.0 // indirect
