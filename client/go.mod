@@ -12,12 +12,11 @@ require (
 	github.com/ARM-software/golang-utils/utils/commonerrors v1.181.0 // indirect
 	github.com/ARM-software/golang-utils/utils/field v1.181.0 // indirect
 	github.com/ARM-software/golang-utils/utils/parallelisation v1.181.0 // indirect
-	github.com/ARM-software/golang-utils/utils/reflection v1.181.0 // indirect
 	github.com/ARM-software/golang-utils/utils/ptr v1.181.0 // indirect
+	github.com/ARM-software/golang-utils/utils/reflection v1.181.0 // indirect
 	github.com/ARM-software/golang-utils/utils/safecast v1.181.0 // indirect
 	github.com/ARM-software/golang-utils/utils/value v1.181.0 // indirect
 	github.com/deckarep/golang-set/v2 v2.9.0 // indirect
-	github.com/go-faker/faker/v4 v4.12.1 // indirect
 	github.com/hashicorp/errwrap v1.0.0 // indirect
 	github.com/hashicorp/go-multierror v1.1.1 // indirect
 	github.com/petermattis/goid v0.0.0-20250813065127-a731cc31b4fe // indirect
@@ -26,5 +25,4 @@ require (
 	go.uber.org/atomic v1.12.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/text v0.45.0 // indirect
 )
