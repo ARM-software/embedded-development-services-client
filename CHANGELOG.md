@@ -1,3 +1,19 @@
+# 1.113.0 (2026-12-22)
+
+## Features
+
+- Updated client due to schema changes (#20261222094453105829023)
+
+## Bugfixes
+
+- Dependency upgrade: golang-utils-1.177.0 (#20261222102010201741967)
+- Dependency upgrade: upload-sarif-4.39.6 (#20261222102030451178269)
+
+## Misc
+
+- #20261214090416573578707, #20261222032347416401216
+
+
 # 1.112.0 (2026-12-22)
 
 ## Misc
