@@ -1,3 +1,10 @@
+# 1.114.0 (2026-12-25)
+
+## Features
+
+- Updated client due to schema changes (#20261225010722566674242)
+
+
 # 1.113.0 (2026-12-22)
 
 ## Features
