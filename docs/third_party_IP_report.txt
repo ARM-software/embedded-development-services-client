@@ -1,6 +1,6 @@
                                 3rd party IP report for Arm embedded development services HTTP client
 
-                                         2026-12-25 01:10:54.606757
+                                         2027-01-01 01:10:46.944499
 
 # Summary:
     Licence compliance: Compliant

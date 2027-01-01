@@ -3971,7 +3971,7 @@
     "licence_href": "https://github.com/ARM-software/embedded-development-services-client/blob/main/LICENSE",
     "name": "Arm embedded development services HTTP client"
   },
-  "render_time": "2026-12-25T01:10:54.606757",
+  "render_time": "2027-01-01T01:10:46.944499",
   "undocumented_exemptions": [],
   "unknown_licences": [
     "github.com/invopop/yaml"
